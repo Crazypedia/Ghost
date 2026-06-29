@@ -38,7 +38,10 @@
     },
     "adapters": {
         "sso": {
-            "active": "DefaultSSOAdapter"
+            "active": "DefaultSSOAdapter",
+            "YunohostSSOAdapter": {
+                "header": "Ynh-User-Email"
+            }
         },
         "cache": {
             "active": "MemoryCache",
